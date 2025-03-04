@@ -4,7 +4,11 @@ In MoSa, variables are declared with the `let` keyword.
 let a;
 // you can also initialize it
 let a = 10;
+// to define a variable with a type, add the type name after a colon. If not specified, will be automatically set from value. 
+let a: num = 10;
 ```
+MoSa is a strictly typed programming language, so if a variable is defined with type X, you won't be able to assign to it a value of type Y later.
+
 ### Modifying a variable and the self-assign `:=` operator
 To modify a variable, we can use an equal sign.
 ```mosa
