@@ -1,6 +1,6 @@
 # If-Else statements
 
-If statements in MoSa are pretty similar to Rust once. `else` is also available.
+If statements in MoSa are pretty similar to Rust ones. `else` is also available.
 
 ```mosa
 let a = 10;
@@ -18,7 +18,7 @@ MoSa has **no** `if { ... } else if { ... } else { ... }` construction support, 
 # Once statements
 
 MoSa has `once` statements. They help to achieve functionality of `match`, `switch` and `else if`(`elif`) from other programming languages. Once statement contains of some amount of if statements, and can also have an else block. If there are *overlapping* statements, the interpreter will stop on the first that works.
-If non of the conditions is satisfied, it'll jump to the `else` block.
+If none of the conditions is satisfied, it'll jump to the `else` block.
 
 ```mosa
 let b = 5;

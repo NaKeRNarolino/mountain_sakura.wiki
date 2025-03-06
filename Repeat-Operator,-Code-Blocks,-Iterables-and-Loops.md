@@ -13,7 +13,7 @@ a // returns 15
 ```
 
 ## Code blocks
-Code blocks are parts of the code. Any code block has it's own scope, parented by the scope it was created in.
+Code blocks are parts of the code. Any code block has its own scope, parented by the scope it was created in.
 For example, code in { } after `if`, `else`, of function declaration is a code block.
 You can also create a code block in any place of the code, using the `block` keyword, as so
 ```mosa
