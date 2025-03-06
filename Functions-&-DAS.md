@@ -6,8 +6,8 @@ Here we'll write a function to calculate a factorial of a number.
 
 
 ```mosa
-// Takes `Num` as arg and returns `Num` as a result
-fn f(of: Num) -> Num {
+// Takes `num` as arg and returns `num` as a result
+fn f(of: num) -> num {
     if of == 1 {
         1
     } else {
@@ -24,7 +24,7 @@ DAS, or double arrow signature in MoSa is a way of writing and calling one-argum
 
 ```mosa
 // The name of the arg is always `it`
-fn f ->> Num -> Num { // It's called DAS for the ->> sign
+fn f ->> num -> num { // It's called DAS for the ->> sign
     if it == 1 {
         1
     } else {
