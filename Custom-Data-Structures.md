@@ -8,7 +8,7 @@ enum EnumName {
 }
 ```
 To access an entry, use the `/>` operator.
-Note, that every enum entry has type of `<EnumName>`, and it's not a primitive type.
+> Note, that every enum entry has type of `<EnumName>`, and it's not a primitive type.
 ```mosa
 let a = EnumName/>EnumEntryName;
 
