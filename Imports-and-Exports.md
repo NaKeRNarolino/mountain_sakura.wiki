@@ -1,6 +1,7 @@
 # THIS IS A WIP FEATURE
 # Imports and Exports
 As of July 18, 2025, MoSa supports importing and exporting functions.
+As of July 25, 2025, exports are temporarily disabled.
 Let's say you have the following hierarchy.
 
 ```

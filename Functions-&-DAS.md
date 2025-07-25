@@ -4,7 +4,6 @@ Functions in MoSa are also pretty similar to the Rust ones.
 
 Here we'll write a function to calculate a factorial of a number.
 
-
 ```mosa
 // Takes `num` as arg and returns `num` as a result
 fn f(of: num) -> num {
@@ -18,8 +17,29 @@ fn f(of: num) -> num {
 let a = f(5);
 a // returns 120
 ```
+If the function does not mean to return anything, it's return type should be `null`. Also, MoSa has the "implicit `null`" feature.
+```mosa
+// returns `null`, even tho not explicitly defined
+fn f() -> {
+    ...
+}
+```
+
+# Lambdas
+Lambdas in MoSa are defined with `::`.
+```mosa
+// we'll assign a lambda to `x`
+immut let x = ::() -> str {
+    "hi"
+};
+
+x() // "hi"
+```
 
 # DAS
+## DAS Was removed at Jul 25, 2025.
+## MoSa will have a |> operator with similar usage.
+
 DAS, or double arrow signature in MoSa is a way of writing and calling one-argument functions. Here we'll make the function above using DAS.
 
 ```mosa
