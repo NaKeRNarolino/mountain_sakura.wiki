@@ -19,7 +19,7 @@ a // returns 120
 ```
 If the function does not mean to return anything, it's return type should be `null`. Also, MoSa has the "implicit `null`" feature.
 ```mosa
-// returns `null`, even tho not explicitly defined
+// returns `null`, even though not explicitly defined
 fn f() -> {
     ...
 }
