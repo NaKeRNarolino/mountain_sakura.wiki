@@ -24,6 +24,7 @@ a // returns 20
 ```
 #### `immut let`
 MoSa has no constants, hence, to create a variable that cannot be modified you can use `immut let`.
+`immut` variables are usually just called immutables.
 ```mosa
 immut let a = 10;
 :=a - 2; // error: cannot reassign an immutable variable 
@@ -33,5 +34,5 @@ immut let a = 10;
 Using `typeof <Expression>` syntax you can get the type identifier as a string.
 ```mosa
 immut let a = "Hello, world!";
-typeof a // returns "num"
+typeof a // returns "str"
 ```

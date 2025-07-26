@@ -36,8 +36,8 @@ immut let x = ::() -> str {
 x() // "hi"
 ```
 
-# DAS
-## DAS Was removed on Jul 25, 2025.
+# ~~DAS~~ (a deprecated feature)
+## DAS Was deprecated on Jul 25, 2025.
 ## MoSa will have a |> operator with similar usage.
 
 DAS, or double arrow signature in MoSa is a way of writing and calling one-argument functions. Here we'll make the function above using DAS.
