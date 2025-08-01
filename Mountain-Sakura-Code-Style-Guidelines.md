@@ -49,22 +49,22 @@ a = someFn(a); // why?
 ## Repeat operator (?:)
 Use it everywhere, where possible (where you don't need the value of the iterable)
 ```mosa
-"hi" ->> printLn;
-"hi" ->> printLn;
-"hi" ->> printLn; // why?
+printLn("hi");
+printLn("hi");
+printLn("hi"); // why?
 for 0..3 {
-    "hi" ->> printLn;
+    printLn("hi");
 } // better
-("hi" ->> printLn)?:3; // perfect!
+repeat (printLn("hi")) ?: 3; // perfect!
 
 for 0..5 {
     someFnCall(0);
     someOtherFnCall(1);
 } // not bad, but no reason to keep the value of the iterable
-(block {
+repeat block {
     someFnCall(0);
     someOtherFnCall(1);
-})?:5; // perfect
+} ?: 5; // perfect
 ```
 
 ## Native Functions

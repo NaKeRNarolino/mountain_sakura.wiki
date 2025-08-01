@@ -60,3 +60,26 @@ f; // "hello, world!"
 ```
 Yes, this does mean that MoSa **executes** the imported files.
 Notice that every file runs **once**, and their output is cached, so if you import file `x` in `y` and `z`, `x` will run only once, and the value it returns is cached, and not recalculated.
+
+# Libraries and raw-path imports
+## Libraries
+If you define Libraries using `add_lib` on MoSaRunner, you can import things for libraries.
+
+```rust
+MoSaRunner::new(...)
+...
+    .add_lib("libname", "path/to/lib")
+...
+```
+
+You can now use the lib by using the `@` sign.
+```mosa
+use @libname:...~>...;
+```
+It's a good practice to name the entry point of the library `lib.mosa`.
+
+## Raw-path imports
+You can also use raw paths to import stuff with the `$` sign.
+```mosa
+use $"path/to/folder":filename~>...;
+```

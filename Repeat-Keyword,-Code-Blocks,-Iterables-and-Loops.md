@@ -1,14 +1,14 @@
-# Repeat operator
-In MoSa we can use the *repeat operator* (`?:`) to repeatedly call some code.
+# Repeat Keyword
+In MoSa we can use the *repeat keyword* (`?:`) to repeatedly call some code.
 
-The repeat operator uses this syntax.
+The repeat keyword uses this syntax.
 ```mosa
-(<Experssion>)?:<Expression>
+repeat <Experssion> ?: <Expression>
 ```
 Where `<Expression>` stands for any expression (including any code blocks). An important thing is that the expression on the *right* of the operator should evaluate to a valid number. If it's a floating point number, it'll loop until it hits the floored value of the number.
 ```mosa
 let a = 10;
-(:=a + 1)?:5;
+repeat (:=a + 1) ?: 5;
 a // returns 15
 ```
 
@@ -27,10 +27,10 @@ You should place a code block in the parentheses, so
 ```mosa
 let a = 10;
 
-(block {
+repeat block {
     :=a + 1;
     :=a * 2;
-})?:2;
+} ?: 2;
 
 a // returns 46
 ```
@@ -42,9 +42,9 @@ So
 ```mosa
 let a = 10;
 
-(block {
+repeat block {
     :=a + ^index;
-})?:2;
+} ?: 2;
 
 a // returns 11 (added 0 and 1 on first and second iterations)
 ```
