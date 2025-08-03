@@ -36,3 +36,5 @@ Using `typeof <Expression>` syntax you can get the type identifier as a string.
 immut let a = "Hello, world!";
 typeof a // returns "str"
 ```
+<br>
+Continue with [Repeat Keyword, Code blocks, Iterables and Loops](https://github.com/NaKeRNarolino/mountain_sakura/wiki/Repeat-Keyword,-Code-Blocks,-Iterables-and-Loops)

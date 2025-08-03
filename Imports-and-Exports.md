@@ -83,3 +83,4 @@ You can also use raw paths to import stuff with the `$` sign.
 ```mosa
 use $"path/to/folder":filename~>...;
 ```
+Continue with [Native Functions](https://github.com/NaKeRNarolino/mountain_sakura/wiki/Native-Functions) and [Mosa Code Style Guidelines](https://github.com/NaKeRNarolino/mountain_sakura/wiki/Mountain-Sakura-Code-Style-Guidelines)

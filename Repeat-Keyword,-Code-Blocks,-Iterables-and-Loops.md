@@ -79,3 +79,5 @@ for 10..13 {
 // 2
 // 12
 ```
+<br>
+Continue with [If & Once Statements](https://github.com/NaKeRNarolino/mountain_sakura/wiki/If-&-Once-Statements)

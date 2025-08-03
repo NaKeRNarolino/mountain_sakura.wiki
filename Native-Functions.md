@@ -1,4 +1,4 @@
-# Native Functions and `use native fn`
+# Native Functions (bindings) and `use native fn`
 Native functions are a way to call Rust code from MoSa.
 A *native* function is a basic Rust function, it takes `Vec<RuntimeValue` as input and should return `RuntimeValue` as an output.
 A native function can be defined in a scope *from the Rust side* of MoSa, however there's going to be a way to add them dynamically to your projects in the future.
@@ -6,13 +6,21 @@ A native function can be defined in a scope *from the Rust side* of MoSa, howeve
 ## Adding a native function
 Here's an example of adding a `printLn` native function.
 ```rust
-// When `scope` is the RuntimeScope the program is using
-scope.add_native_function(String::from("mosa-native~>printLn"), Arc::new(|args| {
-    if let RuntimeValue::String(str) = &args[0] {
-        println!("{}", str);
-    }
-    RuntimeValue::Null
-}));
+use mountain_sakura::prelude::*;
+// In your rust entry point.
+fn main() {
+    MosaRunner::new(...)
+        ...
+        .add_bindings(vec![
+            MoSaBinding("mosa-native~>printLn", |args| {
+                if let RuntimeValue::String(str) = &args[0] {
+                    println!("{}", str);
+                }
+                RuntimeValue::Null
+            })
+        ])
+        ...
+}
 ```
 A `path` for a native function is any string, but the general, MoSa way for them is `"x~>y~>z"`.
 

@@ -36,6 +36,9 @@ immut let x = ::() -> str {
 x() // "hi"
 ```
 
+<br>
+Continue with [Custom Data Structures](https://github.com/NaKeRNarolino/mountain_sakura/wiki/Custom-Data-Structures)
+
 # ~~DAS~~ (a deprecated feature)
 ## DAS Was deprecated on Jul 25, 2025.
 ## MoSa will have a |> operator with similar usage.

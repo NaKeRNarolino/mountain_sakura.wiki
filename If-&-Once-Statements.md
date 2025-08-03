@@ -37,3 +37,5 @@ let a = once {
 
 a // returns 100
 ```
+<br>
+Continue with [Functions](https://github.com/NaKeRNarolino/mountain_sakura/wiki/Functions-&-DAS)
